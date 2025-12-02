@@ -1,0 +1,25 @@
+{
+    "nombre": "Streamer XYZ",
+    "descripcion": "Creador de contenido | Gamer | Editor",
+    "foto": "/static/img/creator.jpg",
+
+    "bio": "Soy creador de contenido especializado en gaming...",
+
+    "redes": [
+        {"nombre": "YouTube", "url": "https://youtube.com"},
+        {"nombre": "TikTok", "url": "https://tiktok.com"},
+        {"nombre": "Instagram", "url": "https://instagram.com"}
+    ],
+
+    "stats": [
+        {"valor": "150K", "label": "Seguidores"},
+        {"valor": "500+", "label": "Videos"},
+        {"valor": "4 años", "label": "Experiencia"}
+    ],
+
+    "galeria": [
+        "/static/img/thumb1.jpg",
+        "/static/img/thumb2.jpg",
+        "/static/img/thumb3.jpg"
+    ]
+}

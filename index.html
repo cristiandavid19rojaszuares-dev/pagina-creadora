@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Creadora de Contenido</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <img src="{{ url_for('static', filename='img/creator.jpg') }}" class="profile-pic" alt="Foto">
+        <h1 class="title">Nombre de la Creadora</h1>
+        <p class="subtitle">Creadora de contenido | Influencer | Artista</p>
+    </div>
+
+    <!-- REDES SOCIALES -->
+    <section class="social-section">
+        <h2>Mis Redes Sociales</h2>
+        <div class="redes">
+            <a href="https://www.instagram.com/elmarianaa/" target="_blank">
+                <img src="/static/img/instagram.png" alt="Instagram">
+            </a>
+
+            <a href="https://www.tiktok.com/es-419/" target="_blank">
+                <img src="/static/img/tiktok.png" alt="TikTok">
+            </a>
+
+            <a href="https://www.youtube.com/account" target="_blank">
+                <img src="/static/img/youtube.png" alt="YouTube">
+            </a>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery-section">
+        <h2>Galería</h2>
+        <div class="gallery">
+            <img src="{{ url_for('static', filename='img/thumb1.jpg') }}" class="image" alt="Foto 1">
+            <img src="{{ url_for('static', filename='img/thumb2.jpg') }}" class="image" alt="Foto 2">
+            <img src="{{ url_for('static', filename='img/thumb3.jpg') }}" class="image" alt="Foto 3">
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Creado con 💜 usando Flask</p>
+    </footer>
+
+</body>
+</html>

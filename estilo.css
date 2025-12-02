@@ -1,0 +1,107 @@
+/* ----- ESTILOS GENERALES ----- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to bottom right, #c084fc, #a855f7, #d946ef);
+    color: white;
+    text-align: center;
+}
+
+/* ----- HERO ----- */
+
+.hero {
+    padding: 40px 20px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+.title {
+    margin-top: 20px;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ----- SECCIONES ----- */
+
+section {
+    margin: 40px 0;
+}
+
+h2 {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+}
+
+/* ----- REDES SOCIALES ----- */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Colores personalizados */
+.instagram { background: #d946ef; }
+.tiktok    { background: #111; }
+.youtube   { background: #ef4444; }
+.twitch    { background: #8b5cf6; }
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+}
+
+/* ----- GALERÍA ----- */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+}
+
+.image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.image:hover {
+    transform: scale(1.06);
+}
+
+/* ----- FOOTER ----- */
+
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    opacity: 0.8;
+}
